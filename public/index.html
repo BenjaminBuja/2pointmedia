@@ -18,7 +18,8 @@
 <meta name="geo.region" content="CH-BS">
 <meta name="geo.placename" content="Basel">
 <meta name="theme-color" content="#1A1A1A">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231A1A1A'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial Black,Arial' font-weight='900' font-size='38' fill='%23DB9A31'%3E2%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -168,6 +169,9 @@ h2.display{font-size:clamp(44px,7vw,92px)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
 .logo{font-family:var(--display);font-size:26px;letter-spacing:.02em;display:flex;align-items:baseline;gap:6px}
 .logo b{color:var(--gold);font-weight:400}
+.logo{align-items:center;gap:12px}.logo img{height:34px;width:auto}.logo span{display:flex;align-items:baseline;gap:6px}
+@media(max-width:420px){.logo img{height:30px}.logo{gap:9px}}
+
 .nav ul{display:flex;gap:30px;list-style:none;font-size:15px;font-weight:500;color:#ddd}
 .nav ul a:hover{color:var(--gold)}
 .nav .btn{padding:12px 20px;font-size:14px}
@@ -523,7 +527,7 @@ footer a:hover{color:var(--gold)}
 <!-- NAV -->
 <header class="nav" id="nav">
   <div class="wrap">
-    <a href="#top" class="logo" aria-label="2Point Media Startseite">2POINT <b>MEDIA</b></a>
+    <a href="#top" class="logo" aria-label="2Point Media Startseite"><img src="/img/brand/2pm-zeichen.png" alt="" width="400" height="176"><span>2POINT <b>MEDIA</b></span></a>
     <nav aria-label="Hauptnavigation">
       <ul>
         <li><a href="/social-recruiting">Mitarbeiter finden</a></li>
@@ -992,7 +996,7 @@ footer a:hover{color:var(--gold)}
 <footer>
   <div class="wrap">
     <div>
-      <a href="#top" class="logo">2POINT <b>MEDIA</b></a>
+      <a href="#top" class="logo"><img src="/img/brand/2pm-zeichen.png" alt="" width="400" height="176"><span>2POINT <b>MEDIA</b></span></a>
       <p style="margin-top:14px;max-width:320px">Marketingagentur für Handwerksbetriebe: Social Recruiting, Kundengewinnung, Videoproduktion und Webseiten. Aus Basel, für die ganze Deutschschweiz.</p>
     </div>
     <div><h4>Kontakt</h4><ul><li><a href="tel:+41795516738">+41 79 551 67 38</a></li><li><a href="mailto:info@2pointmedia.ch">info@2pointmedia.ch</a></li><li>St. Jakob-Strasse 200<br>4052 Basel</li></ul></div>
