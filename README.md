@@ -23,10 +23,12 @@ Gleiches Setup wie bei fast-recruiting: GitHub-Repo → Cloudflare Worker.
    und bei Onepage die Domain entfernen.
 
 ## Noch zu erledigen
-- Bilder liegen noch auf dem Onepage-Server (onecdn.io). Vor dem Kündigen von Onepage alle Bilder herunterladen,
-  in `public/img/` legen und in `index.html` (Zeile mit `var CDN =`) auf `img/` umstellen.
+- Bilder: Die Startseite holt keine Bilder mehr vom Onepage-Server. Standbilder, Kundenlogos und Personenfotos liegen
+  in `public/img/` (hero, reel, logos, people). Nur noch das Vorschaubild für geteilte Links (og:image) und das Logo in den
+  strukturierten Daten zeigen auf onecdn.io – vor dem Kündigen von Onepage ersetzen.
+- Fehlt noch: Logo Re-Forest GmbH (weiss oder transparent, SVG oder PNG) für die Logoleiste.
 - Logo: aktuell ein Text-Logo. Für das echte Logo die SVG-Datei in `public/img/` legen.
-- Impressum: UID-Nummer ergänzen.
+- Impressum: Sitz-Adresse klären (Handelsregister: Therwil, Webseite: Basel).
 - Freigaben: Fenster Nauer ist jetzt mit Namen und Zahlen drin (Fallstudie auf /social-recruiting: 241 Bewerbungen auf 7 Stellen,
   gezählt aus dem Bewerbermanagement, Stand Nov. 2026). Die ältere anonyme Zahl «100 Bewerbungen / 80 qualifiziert, Fensterbauer
   Region Basel» steht noch auf Startseite und Referenzen – prüfen, ob sie noch stimmt, oder durch die neue ersetzen.
