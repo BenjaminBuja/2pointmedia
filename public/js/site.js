@@ -9,18 +9,29 @@
     nav.querySelectorAll('nav a').forEach(function(a){ a.addEventListener('click', function(){ nav.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); }); });
   }
 
-  // Bilder (noch vom Onepage-CDN)
-  var img = function(id){ return 'https://onecdn.io/media/' + id + '/preview'; };
+  // Bilder: die meisten liegen jetzt im Projekt unter /img. Was noch fehlt, kommt in normaler Grösse vom Onepage-Server.
+  // (Früher stand hier «/preview» – das ist nur ein 70-Pixel-Unschärfebild, darum waren die Bilder verschwommen.)
+  var LOCAL = {
+    '468d000d-8559-4dc4-8ef3-0c9ccb156b88':'/img/people/benjamin-buja-160.webp',
+    '0f4a6d7e-249d-4f91-8ff9-10fec858fb21':'/img/people/roman-bueriki.webp',
+    'eb6755d8-fb0e-4c94-ba50-747992dd50ef':'/img/people/beat-fuchser.webp',
+    '3580ac24-7446-48d6-8c83-46734809c830':'/img/people/daniel-furrer.webp',
+    '5db4a3a3-23da-4d5e-9269-51877f28a691':'/img/people/dejan-lukic.webp',
+    'ccd4e6f7-f68d-4f16-9b14-d73c74092253':'/img/people/werner-ruckli.webp',
+    'a3cb2b0d-a259-441f-b020-aa5335988c3b':'/img/people/livio-brun.webp',
+    '74a36ab9-52b7-4937-838e-505db4b579ef':'/img/people/bilgay-coruk.webp',
+    '7b0340dc-ee63-4983-86ae-8354afa73226':'/img/people/andre-nusser.webp'
+  };
+  var img = function(id){ return LOCAL[id] || 'https://onecdn.io/media/' + id + '/md'; };
   document.querySelectorAll('img[data-src]').forEach(function(el){ el.src = img(el.dataset.src); });
 
   // =====================================================================
   // VIDEOS – gleiche Liste wie auf der Startseite (index.html, VIDEOS).
   // Solange url leer ist, wird das Video (bzw. der Block mit data-needs-video) ausgeblendet.
   // =====================================================================
-  var VT = 'https://onecdn.io/video-thumbnail/';
   var VIDEOS = {
-    adam:   { url:'https://vimeo.com/1155500968', poster: VT + 'cd891f63-43fa-4343-ac36-adb35b75a9fa_b71f7f6b-ba7d-459f-a403-e662a4fd705f/preview', tall:true },
-    mollet: { url:'https://vimeo.com/1160553589', poster: VT + '246e73ce-2562-4f85-a3c1-5a212b50b824_961045ae-2799-41de-9775-d80810998192/preview', tall:true },
+    adam:   { url:'https://vimeo.com/1155500968', poster:'/img/reel/kundenstimme-adam.webp', tall:true },
+    mollet: { url:'https://vimeo.com/1160553589', poster:'/img/reel/kundenstimme-mollet.webp', tall:true },
     nauer:  { url:'', poster:'', tall:false },   // <- Kundenstimme Fenster Nauer (fertiger Schnitt, z. B. Vimeo-Link)
     tunc:   { url:'', poster:'', tall:false }    // <- Kundenstimme Tunc (fertiger Schnitt)
   };
