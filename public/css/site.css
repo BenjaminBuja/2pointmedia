@@ -28,6 +28,9 @@ a:hover{text-decoration:underline;text-underline-offset:3px}
 .logo{font-family:var(--display);font-size:24px;letter-spacing:.02em;color:#fff;display:flex;align-items:baseline;gap:6px}
 .logo b{color:var(--gold);font-weight:400}
 .logo:hover{text-decoration:none}
+.logo{align-items:center;gap:12px}.logo img{height:34px;width:auto}.logo span{display:flex;align-items:baseline;gap:6px}
+@media(max-width:420px){.logo img{height:30px}.logo{gap:9px}}
+
 .nav ul{display:flex;gap:26px;list-style:none;font-size:15px;font-weight:500}
 .nav ul a{color:#ddd}
 .nav ul a:hover,.nav ul a[aria-current]{color:var(--gold);text-decoration:none}

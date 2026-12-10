@@ -28,13 +28,13 @@ Gleiches Setup wie bei fast-recruiting: GitHub-Repo → Cloudflare Worker.
   strukturierten Daten zeigen auf onecdn.io – vor dem Kündigen von Onepage ersetzen.
 - Fehlt noch: Logo Re-Forest GmbH (weiss oder transparent, SVG oder PNG) für die Logoleiste.
 - Logo: aktuell ein Text-Logo. Für das echte Logo die SVG-Datei in `public/img/` legen.
-- Impressum: Sitz-Adresse klären (Handelsregister: Therwil, Webseite: Basel).
+- Impressum: Sitz bleibt St. Jakob-Strasse 200, Basel (Handelsregister wird von Benjamin angepasst).
 - Freigaben: Fenster Nauer ist jetzt mit Namen und Zahlen drin (Fallstudie auf /social-recruiting: 241 Bewerbungen auf 7 Stellen,
   gezählt aus dem Bewerbermanagement, Stand Nov. 2026). Die ältere anonyme Zahl «100 Bewerbungen / 80 qualifiziert, Fensterbauer
   Region Basel» steht noch auf Startseite und Referenzen – prüfen, ob sie noch stimmt, oder durch die neue ersetzen.
 - Kundenstimmen-Videos Fenster Nauer und Tunc: fertigen Schnitt auf Vimeo/YouTube hochladen und den Link in `public/js/site.js`
   bei `VIDEOS.nauer` bzw. `VIDEOS.tunc` eintragen. Solange der Link leer ist, bleibt das Video unsichtbar.
-- Google-Bewertungen: Link zum Google-Unternehmensprofil und Sternzahl liefern, dann kommen sie als Vertrauens-Element rein.
+- Google-Bewertungen: stehen im Einstieg der Startseite (5,0 bei 12 Bewertungen, Stand Dez. 2026). Bei neuen Bewertungen die Zahl in `index.html` anpassen.
 - Preisrahmen («ab CHF …») und Vertragsbedingungen (Laufzeit, Videos gehören dem Kunden) wären starke Vertrauens-Elemente.
 - Meta-Pixel: Das Formular meldet bereits ein «Lead»-Ereignis, sobald ein Pixel eingebaut ist (dann Datenschutz ergänzen).
 - Die alte Adresse /kontaktanfrage wird automatisch auf das neue Formular weitergeleitet.
